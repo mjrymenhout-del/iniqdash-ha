@@ -1,0 +1,13 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "IniqDash Widget Studio",
+        "description": "Adds IniqDash Widget Studio to the sidebar (administrators) and the IniqDash Widget card to every dashboard."
+      }
+    },
+    "abort": {
+      "single_instance_allowed": "IniqDash Widget Studio is already set up."
+    }
+  }
+}

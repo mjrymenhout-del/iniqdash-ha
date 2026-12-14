@@ -1,0 +1,21 @@
+{
+  "domain": "iniqdash",
+  "name": "IniqDash Widget Studio",
+  "codeowners": [
+    "@mjrymenhout-del"
+  ],
+  "config_flow": true,
+  "dependencies": [
+    "http",
+    "frontend",
+    "panel_custom",
+    "websocket_api"
+  ],
+  "documentation": "https://github.com/mjrymenhout-del/iniqdash-ha",
+  "integration_type": "service",
+  "iot_class": "calculated",
+  "issue_tracker": "https://github.com/mjrymenhout-del/iniqdash-ha/issues",
+  "requirements": [],
+  "single_config_entry": true,
+  "version": "0.4.0-beta.1"
+}
