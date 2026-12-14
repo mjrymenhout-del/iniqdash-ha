@@ -4,6 +4,7 @@
 
 <p align="center">
   <a href="https://my.home-assistant.io/redirect/hacs_repository/?owner=mjrymenhout-del&repository=iniqdash-ha&category=integration"><img src="images/add-button.png" alt="Add to my Home Assistant" height="56"></a>
+  <a href="../../releases"><img src="images/btn-releases.png" alt="Releases" height="56"></a>
 </p>
 
 <p align="center">
@@ -112,6 +113,16 @@ The ZIP also holds a step-by-step guide (`INSTALL.md`) for Home Assistant OS wit
 
 Open an [issue](../../issues) with your Home Assistant version, the browser or app, what you did and what you expected.
 Screenshots help. **Never include access tokens, passwords or the contents of `.storage` files.**
+
+## The IniqDash family
+
+<table>
+  <tr>
+    <td width="33%" align="center"><a href="https://github.com/mjrymenhout-del/iniqdash-ha"><img src="images/family-widget-studio.jpg" alt="IniqDash Widget Studio"></a><br><b>IniqDash Widget Studio</b><br>For Home Assistant (this repository)</td>
+    <td width="33%" align="center"><a href="https://github.com/mjrymenhout-del/iniqdash-dashboard"><img src="images/family-dashboard.jpg" alt="IniqDash Dashboard"></a><br><b>IniqDash Dashboard</b><br>The standalone dashboard, with a live demo</td>
+    <td width="33%" align="center"><a href="https://github.com/mjrymenhout-del/iniqdash-assets"><img src="images/family-assets.jpg" alt="IniqDash Assets"></a><br><b>IniqDash Assets</b><br>Pictures, animations and designs</td>
+  </tr>
+</table>
 
 ## Licence
 
