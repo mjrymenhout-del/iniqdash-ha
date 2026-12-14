@@ -49,6 +49,7 @@ IniqDash uses the Material Design Icons that Home Assistant itself provides; non
 
 ## Not third-party (for the avoidance of doubt)
 - Every other picture in this repository is original project artwork under the project licence (MPL-2.0): the theme backgrounds
-  (`assets/themes/*.svg`), the sample media artwork (`assets/img/media/*.jpg`), the popup sample (`assets/img/popups/*.svg`) and the widget
+  (`assets/themes/*.svg`), the image library that is downloaded when used (generated with AI image tools for IniqDash by the
+  project owner), the sample media artwork (`assets/img/media/*.jpg`), the popup sample (`assets/img/popups/*.svg`) and the widget
   previews (`widgets/default/*/assets/`).
 - Home Assistant is a separate project (Apache-2.0) and is **not** included; IniqDash runs inside it as a custom integration.

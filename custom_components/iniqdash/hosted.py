@@ -48,7 +48,8 @@ from homeassistant.helpers.storage import Store
 
 from .const import DOMAIN
 
-ASSETS_URL = "https://leap-it.be/iniqdash-assets/"
+# the public assets repository, pinned to one commit (an address that never changes): ha/tools/stage-assets.sh builds its content
+ASSETS_URL = "https://cdn.jsdelivr.net/gh/mjrymenhout-del/iniqdash-assets@78d9f34aa65260a7d96e86d8f2a2b808a2a485ab/"
 TTL = 600
 MISS_TTL = 20
 MAX_LIST, MAX_MANIFEST, MAX_FILE = 2 * 1024 * 1024, 2 * 1024 * 1024, 8 * 1024 * 1024
